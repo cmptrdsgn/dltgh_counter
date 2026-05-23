@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DLTGH Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>DLTGH Counter</h1>
+        <p class="subtitle">Indian Military Academy Cadet Edition</p>
+
+        <div class="card">
+
+            <div class="today-box">
+                <h3>Today's Date</h3>
+                <p id="todayDate"></p>
+            </div>
+
+            <label for="endDate">Term Ending Date</label>
+            <input type="date" id="endDate">
+
+            <button onclick="calculateDLTGH()">Calculate DLTGH</button>
+
+            <div class="result">
+                <h2 id="dltgh">DLTGH: --</h2>
+                <p id="message"></p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
